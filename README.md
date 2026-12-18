@@ -1,7 +1,8 @@
-# Baris Ari
+# Baris Ari · BarisLabs
 
-I maintain a Lean 4 complexity package and contribute to formal mathematics and open-source
-braille translation software.
+I'm an independent researcher and open-source maintainer. I run **BarisLabs**, where I
+use AI agents to help develop and check mathematical proofs. I maintain a Lean 4
+complexity package and contribute to open-source braille translation software.
 
 ## Which numbers have descending digits in three bases?
 
